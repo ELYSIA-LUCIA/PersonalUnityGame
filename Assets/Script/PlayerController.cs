@@ -83,6 +83,7 @@ public class PlayerController : MonoBehaviour
             p.y < arenaMin.y || p.y > arenaMax.y ||
             p.z < arenaMin.z || p.z > arenaMax.z)
         {
+            Debug.LogWarning($"LOSE_BY_OLD_PLAYER_BOUNDS {name} pos={p} arenaMin={arenaMin} arenaMax={arenaMax}");
             MenuController.Instance?.GameOver(false);
         }
     }

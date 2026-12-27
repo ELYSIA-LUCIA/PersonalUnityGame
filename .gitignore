@@ -42,3 +42,7 @@ stacktrace.log
 # OS generated
 .DS_Store
 Thumbs.db
+
+# Local work logs and backups
+.workbuddy/
+_backup/
